@@ -7,7 +7,7 @@ dotenv.config({
 });
 
 const configurations = {
-    'API':{
+    API:{
         PORT:process.env.API_PORT || 3000,
     }
 }
